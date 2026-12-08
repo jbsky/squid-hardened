@@ -6,8 +6,7 @@
 # Aucune version ici : versions.json (racine du depot) est la seule source.
 # La CI passe les build-args par jbsky/hardened-ci/versions, `make build` par
 # scripts/versions-build-args.py --docker ; le job lint refuse toute valeur
-# par defaut. Pas d'ARG ALPINE_VERSION : les FROM epinglent tag ET digest, et
-# --check compare ce tag a .alpine.
+# par defaut. Pas d'ARG ALPINE_VERSION : les FROM epinglent tag ET digest.
 
 # ---------- Stage 1 : builder ----------------------------------------
 FROM alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc AS builder

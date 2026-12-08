@@ -4,6 +4,5 @@
   "c-icap_sha256": "7d0e70c6226a3e51b4832bcfdee8d398e687ecb7bb139a9e37f9c6eea8fd02db",
   "squidclamav": "7.5",
   "squidclamav_sha256": "4d076b692e45cb78b384b5c4a1c63f755d565bdc01c732cc5ddbb8b4f046ceae",
-  "clamav": "1.5.5",
-  "alpine": "3.25"
+  "clamav": "1.5.5"
 }
