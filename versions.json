@@ -5,5 +5,5 @@
   "squidclamav": "7.5",
   "squidclamav_sha256": "4d076b692e45cb78b384b5c4a1c63f755d565bdc01c732cc5ddbb8b4f046ceae",
   "clamav": "1.5.5",
-  "alpine": "3.24"
+  "alpine": "3.25"
 }
