@@ -9,7 +9,7 @@
 # par defaut. Pas d'ARG ALPINE_VERSION : les FROM epinglent tag ET digest.
 
 # ---------- Stage 1 : builder ----------------------------------------
-FROM alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc AS builder
+FROM alpine:3.25@sha256:5cae533270ab7301a6d13ec3c452b0c9e5b5072dd042cd66a03b3d870b7ee0f1 AS builder
 
 ARG C_ICAP_VERSION
 ARG C_ICAP_SHA256
@@ -106,7 +106,7 @@ COPY go.mod init.go ./
 RUN CGO_ENABLED=0 GOOS=linux go build -ldflags='-s -w' -o /init .
 
 # ---------- Stage 3 : prep (assemble runtime filesystem) ------------
-FROM alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc AS prep
+FROM alpine:3.25@sha256:5cae533270ab7301a6d13ec3c452b0c9e5b5072dd042cd66a03b3d870b7ee0f1 AS prep
 
 # -- Runtime APK installs split to stay within proxy 240s timeout --
 
